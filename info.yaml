@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:       "Vending Machine FSM"
-  author:      "Nama kamu"
+  author:      "Tirta Aji"
   description: "Moore FSM vending machine: kopi Rp5.000, teh Rp10.000"
   language:    "Verilog"
   clock_hz:    0          # clock manual
